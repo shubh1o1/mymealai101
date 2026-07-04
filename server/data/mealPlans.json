@@ -1,0 +1,29 @@
+{
+  "Vegetarian": {
+    "breakfast": "Vegetable poha with peanuts and lemon.",
+    "lunch": "Jeera rice with dal tadka and sauteed seasonal vegetables.",
+    "dinner": "Chapati with paneer bhurji and cucumber salad.",
+    "groceryList": ["Green chilies", "Lemon", "Coriander", "Paneer", "Cucumber"],
+    "substitutions": ["Paneer -> Tofu", "Jeera rice -> Plain rice", "Poha -> Upma"],
+    "budgetAssessment": "This plan is likely to fit your budget because it prioritizes simple staples and pantry reuse.",
+    "explanation": "This plan balances comfort and practicality by reusing core pantry items."
+  },
+  "Non-Vegetarian": {
+    "breakfast": "Masala omelette with toasted bread.",
+    "lunch": "Egg fried rice with stir-fried vegetables.",
+    "dinner": "Chicken curry with chapati.",
+    "groceryList": ["Eggs", "Spring onion", "Chicken", "Ginger", "Garlic"],
+    "substitutions": ["Chicken curry -> Egg curry", "Bread -> Roti", "Egg fried rice -> Veg fried rice"],
+    "budgetAssessment": "This plan can fit your budget if protein portions are kept moderate and pantry staples are reused.",
+    "explanation": "The meals distribute protein across the day while keeping prep straightforward."
+  },
+  "Vegan": {
+    "breakfast": "Overnight oats with banana and chia.",
+    "lunch": "Rice bowl with chana masala and sauteed spinach.",
+    "dinner": "Tofu stir fry with millet roti.",
+    "groceryList": ["Chana", "Spinach", "Tofu", "Banana", "Chia seeds"],
+    "substitutions": ["Tofu -> Mushroom", "Chana -> Rajma", "Millet roti -> Wheat roti"],
+    "budgetAssessment": "This plan is generally budget-friendly due to legumes and grains as the primary base.",
+    "explanation": "The menu keeps a high-fiber vegan structure with pantry-friendly staples."
+  }
+}
